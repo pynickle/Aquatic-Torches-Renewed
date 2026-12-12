@@ -3,7 +3,15 @@
     "master"
   ],
   "plugins": [
-    "@semantic-release/commit-analyzer",
+    [
+      "@semantic-release/commit-analyzer",
+      {
+        "preset": "conventionalcommits",
+        "parserOpts": {
+          "noteKeywords": ["BREAKING CHANGE", "BREAKING CHANGES", "BREAKING"]
+        }
+      }
+    ],
     [
       "@semantic-release/release-notes-generator",
       {
@@ -47,9 +55,9 @@
     [
       "semantic-release-minecraft",
       {
-        "game_versions": ["26.1", "26.1.1"],
+        "game_versions": ["26.4"],
         "mod_loaders": "${ loader }",
-        "display_name": "[${ name } 26.1] ${ nextRelease.version }",
+        "display_name": "[${ name } 26.4] ${ nextRelease.version }",
         "glob": "${ loader }/build/libs/aquatic-torches-renewed-${ nextRelease.version }.jar",
         "strategies": [
           {
@@ -64,11 +72,12 @@
         "curseforge": {
           "project_id": "1395990",
           "java_versions": 25,
-          "environments": "client"
+          "environments": ["client", "server"]
         },
         "modrinth": {
           "project_id": "lWBdkVcQ",
-          "version_number": "${ nextRelease.version }+${ loader }"
+          "version_number": "${ nextRelease.version }+${ loader }",
+          "environment": "client_and_server"
         }
       }
     ]

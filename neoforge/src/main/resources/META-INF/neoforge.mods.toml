@@ -1,7 +1,7 @@
 modLoader = "javafml"
 loaderVersion = "[2,)"
-#issueTrackerURL = ""
 license = "MIT"
+issueTrackerURL = "https://github.com/pynickle/Aquatic-Torches-Renewed/issues"
 
 [[mods]]
 modId = "aquatic_torches_renewed"
@@ -9,21 +9,21 @@ version = "${version}"
 displayName = "Aquatic Torches Renewed"
 authors = "ENC_Euphony"
 description = '''
-Aquatic Torches Renewed.
+Torches that stay lit underwater.
 '''
-#logoFile = ""
+displayURL = "https://modrinth.com/mod/aquatic-torches-renewed"
 
 [[dependencies.aquatic_torches_renewed]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.1,)"
+versionRange = "[26.4-beta,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.aquatic_torches_renewed]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.1,)"
+versionRange = "[26.4,27)"
 ordering = "NONE"
 side = "BOTH"
 

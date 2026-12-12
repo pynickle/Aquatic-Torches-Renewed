@@ -3,34 +3,29 @@
   "id": "aquatic_torches_renewed",
   "version": "${version}",
   "name": "Aquatic Torches Renewed",
-  "description": "Aquatic Torches Renewed.",
+  "description": "Torches that stay lit underwater.",
   "authors": [
     "ENC_Euphony"
   ],
   "contact": {
-    "homepage": ""
+    "homepage": "https://modrinth.com/mod/aquatic-torches-renewed",
+    "sources": "https://github.com/pynickle/Aquatic-Torches-Renewed",
+    "issues": "https://github.com/pynickle/Aquatic-Torches-Renewed/issues"
   },
   "license": "MIT",
-  "icon": "assets/aquatic_torches_renewed/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
       "com.euphony.aquatic_torches_renewed.fabric.AquaticTorchesRenewedFabric"
-    ],
-    "client": [
-      "com.euphony.aquatic_torches_renewed.fabric.client.AquaticTorchesRenewedFabricClient"
     ]
   },
   "mixins": [
     "aquatic_torches_renewed.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.16",
-    "minecraft": "~26.1",
-    "java": ">=21",
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
     "fabric-api": "*"
-  },
-  "suggests": {
-    "another-mod": "*"
   }
 }

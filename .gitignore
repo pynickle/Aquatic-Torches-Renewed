@@ -120,6 +120,9 @@ runs/
 
 node_modules/
 
-.project
-
-/.settings/
+# Local agent / MCP config (same layout as Better-Client)
+/.agents/
+/.codex/
+/.grok/
+opencode.jsonc
+.mcp.json
