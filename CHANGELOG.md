@@ -1,3 +1,17 @@
+## [5.0.0](https://github.com/pynickle/Aquatic-Torches-Renewed/compare/v4.0.0...v5.0.0) (2026-12-12)
+
+### ⚠ BREAKING CHANGES
+
+* port to 26.3
+
+### ✨ Features
+
+* port to 26.3 ([ebbc121](https://github.com/pynickle/Aquatic-Torches-Renewed/commit/ebbc1216009cb6da10f8edbad793dd2c3d359296))
+
+### 📚 Documentation
+
+* ref ([f3877b2](https://github.com/pynickle/Aquatic-Torches-Renewed/commit/f3877b29d128ee03abf80532e1e57eb537d816b1))
+
 ## [4.0.0](https://github.com/pynickle/Aquatic-Torches-Renewed/compare/v3.0.0...v4.0.0) (2026-12-12)
 
 ### ⚠ BREAKING CHANGES
