@@ -16,14 +16,14 @@ displayURL = "https://modrinth.com/mod/aquatic-torches-renewed"
 [[dependencies.aquatic_torches_renewed]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.4-beta,)"
+versionRange = "[26.3,26.4)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.aquatic_torches_renewed]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.4,27)"
+versionRange = "[26.3,26.4)"
 ordering = "NONE"
 side = "BOTH"
 

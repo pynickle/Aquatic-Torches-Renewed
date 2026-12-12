@@ -13,8 +13,8 @@ import net.minecraft.world.level.material.Fluids;
 /**
  * Waterlogging shared by the standing and wall torches.
  * <p>
- * 26.4 has one {@code Fluids.WATER} fluid. Source and flowing are
- * {@code FluidState} values: {@code getSource()} and {@code getFlowing(int)}.
+ * 26.3 still has {@code Fluids.FLOWING_WATER}. Source and flowing states are
+ * {@code getSource(boolean)} and {@code getFlowing(int, boolean)}.
  * A waterlogged block schedules water from {@code updateShape}, the same hook
  * vanilla uses on {@code ChainBlock}.
  */
@@ -25,8 +25,9 @@ final class AquaticWater {
     }
 
     static BlockState copyFluid(BlockState state, FluidState fluid) {
-        boolean water = fluid.getType() == Fluids.WATER;
-        int amount = water ? fluid.getAmount() : 8;
+        boolean flowing = fluid.getType() == Fluids.FLOWING_WATER;
+        boolean water = flowing || fluid.getType() == Fluids.WATER;
+        int amount = flowing ? fluid.getAmount() : 8;
         return state.setValue(BlockStateProperties.WATERLOGGED, water).setValue(LEVEL, amount);
     }
 
@@ -35,7 +36,7 @@ final class AquaticWater {
             return Fluids.EMPTY.defaultFluidState();
         }
         int amount = state.getValue(LEVEL);
-        return amount >= 8 ? Fluids.WATER.getSource() : Fluids.WATER.getFlowing(amount);
+        return amount >= 8 ? Fluids.WATER.getSource(false) : Fluids.WATER.getFlowing(amount, false);
     }
 
     static void schedule(BlockState state, LevelReader level, ScheduledTickAccess ticks, BlockPos pos) {
