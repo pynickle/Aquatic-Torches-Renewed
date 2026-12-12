@@ -16,13 +16,3 @@
 A glow ink sac above a stick gives four aquatic torches. The item sits in the Functional Blocks creative tab, after the redstone torch. The wall variant is placed against a solid side and drops the same item.
 
 On Fabric, install [Fabric API](https://modrinth.com/mod/fabric-api).
-
-## Development
-
-This branch targets **Minecraft 26.4** on **Java 25**. The layout is Architectury (`common`, `fabric`, `neoforge`), using `loom-no-remap` `1.17-SNAPSHOT` and Gradle `9.9.3`.
-
-```bash
-./gradlew :common:compileJava :fabric:compileJava :neoforge:compileJava
-```
-
-Loader versions and the game version are in `gradle.properties`. Agent notes for this codebase are in `AGENTS.md`.
